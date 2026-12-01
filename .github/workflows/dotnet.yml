@@ -18,7 +18,7 @@ jobs:
     steps:
     - uses: actions/checkout@v7
     - name: Run the Cake script
-      uses: cake-build/cake-action@v3
+      uses: cake-build/cake-action@v4
       with:
         script-path: build.cake
         target: Test
