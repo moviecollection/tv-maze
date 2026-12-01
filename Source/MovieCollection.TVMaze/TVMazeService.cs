@@ -819,7 +819,7 @@ namespace MovieCollection.TVMaze
             return new HttpResponse<T>
             {
                 Response = JsonConvert.DeserializeObject<T>(json),
-                IsSuccess = response.IsSuccessStatusCode,
+                IsSuccessStatusCode = response.IsSuccessStatusCode,
                 StatusCode = response.StatusCode,
             };
         }

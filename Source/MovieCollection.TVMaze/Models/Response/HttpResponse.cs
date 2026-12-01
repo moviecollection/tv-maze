@@ -4,10 +4,19 @@ namespace MovieCollection.TVMaze.Models
 {
     public class HttpResponse<T>
     {
-        public T? Response { get; set; }
+        /// <summary>
+        /// Gets the response content.
+        /// </summary>
+        public T? Response { get; internal set; }
 
-        public bool IsSuccess { get; set; }
+        /// <summary>
+        /// Gets a value that indicates if the HTTP response was successful.
+        /// </summary>
+        public bool IsSuccessStatusCode { get; internal set; }
 
-        public HttpStatusCode StatusCode { get; set; }
+        /// <summary>
+        /// Gets the status code of the HTTP response.
+        /// </summary>
+        public HttpStatusCode StatusCode { get; internal set; }
     }
 }

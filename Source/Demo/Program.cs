@@ -97,9 +97,9 @@ Start:
         {
             var result = await _service.SearchShowsAsync("fleabag");
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -121,7 +121,7 @@ Start:
 
             var result = await _service.SearchSingleShowAsync(request);
 
-            if (result.IsSuccess && result.Response is not null)
+            if (result.IsSuccessStatusCode && result.Response is not null)
             {
                 Print(result.Response);
             }
@@ -132,7 +132,7 @@ Start:
             // BoJack Horseman
             var result = await _service.SearchByIMDbIdAsync("tt3398228");
 
-            if (result.IsSuccess && result.Response is not null)
+            if (result.IsSuccessStatusCode && result.Response is not null)
             {
                 Print(result.Response);
             }
@@ -143,7 +143,7 @@ Start:
             // Solar Opposites
             var result = await _service.SearchByTVDbIdAsync("375892");
 
-            if (result.IsSuccess && result.Response is not null)
+            if (result.IsSuccessStatusCode && result.Response is not null)
             {
                 Print(result.Response);
             }
@@ -153,7 +153,7 @@ Start:
         {
             var result = await _service.SearchByTVRageIdAsync("24493");
 
-            if (result.IsSuccess && result.Response is not null)
+            if (result.IsSuccessStatusCode && result.Response is not null)
             {
                 Print(result.Response);
             }
@@ -163,9 +163,9 @@ Start:
         {
             var result = await _service.SearchPeopleAsync("cate");
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -183,9 +183,9 @@ Start:
             // Common mistake: if you want UK's schedule pass "GB" as country.
             var result = await _service.GetScheduleAsync(country: "US");
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -201,9 +201,9 @@ Start:
         {
             var result = await _service.GetStreamingScheduleAsync(country: "US");
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -224,7 +224,7 @@ Start:
 
             var result = await _service.GetShowInfoAsync(request);
 
-            if (result.IsSuccess && result.Response is not null)
+            if (result.IsSuccessStatusCode && result.Response is not null)
             {
                 Print(result.Response);
             }
@@ -234,9 +234,9 @@ Start:
         {
             var result = await _service.GetShowEpisodesListAsync(16149);
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -252,7 +252,7 @@ Start:
         {
             var result = await _service.GetShowEpisodeAsync(16149, 2, 3);
 
-            if (result.IsSuccess && result.Response is not null)
+            if (result.IsSuccessStatusCode && result.Response is not null)
             {
                 Print(result.Response);
             }
@@ -262,9 +262,9 @@ Start:
         {
             var result = await _service.GetShowEpisodesByDateAsync(17078, new DateTime(2019, 04, 12));
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -280,9 +280,9 @@ Start:
         {
             var result = await _service.GetShowSeasonsAsync(17078);
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -298,9 +298,9 @@ Start:
         {
             var result = await _service.GetSeasonEpisodesAsync(82424);
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -316,9 +316,9 @@ Start:
         {
             var result = await _service.GetShowCastAsync(530);
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -334,9 +334,9 @@ Start:
         {
             var result = await _service.GetShowCrewAsync(530);
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -352,9 +352,9 @@ Start:
         {
             var result = await _service.GetShowAliasesAsync(171);
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -370,9 +370,9 @@ Start:
         {
             var result = await _service.GetShowImagesAsync(269);
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -393,7 +393,7 @@ Start:
 
             var result = await _service.GetEpisodeByIdAsync(request);
 
-            if (result.IsSuccess && result.Response is not null)
+            if (result.IsSuccessStatusCode && result.Response is not null)
             {
                 Print(result.Response);
             }
@@ -408,7 +408,7 @@ Start:
 
             var result = await _service.GetPersonInfoAsync(request);
 
-            if (result.IsSuccess && result.Response is not null)
+            if (result.IsSuccessStatusCode && result.Response is not null)
             {
                 Print(result.Response);
             }
@@ -424,9 +424,9 @@ Start:
 
             var result = await _service.GetCastCreditsAsync(request);
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
@@ -448,9 +448,9 @@ Start:
 
             var result = await _service.GetCrewCreditsAsync(request);
 
-            if (!result.IsSuccess || result.Response is null)
+            if (!result.IsSuccessStatusCode || result.Response is null)
             {
-                Console.WriteLine("IsSuccess: {0}", result.IsSuccess);
+                Console.WriteLine("IsSuccess: {0}", result.IsSuccessStatusCode);
                 Console.WriteLine("StatusCode: {0}", result.StatusCode);
 
                 return;
